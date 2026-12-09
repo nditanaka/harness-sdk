@@ -9,7 +9,7 @@ Core components:
 - SteeringHandler: Base class for guidance logic with local context
 - SteeringContextCallback: Protocol for context update functions
 - SteeringContextProvider: Protocol for multi-event context providers
-- ToolSteeringAction/ModelSteeringAction: Proceed/Guide/Interrupt decisions
+- ToolSteeringAction (Proceed/Guide/Interrupt) / ModelSteeringAction (Proceed/Guide): handler decisions
 
 Usage:
     handler = LLMSteeringHandler(system_prompt="...")
